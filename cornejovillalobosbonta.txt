@@ -1,0 +1,3 @@
+echo "Cristopher Cornejo Valdivia"
+echo "Cristian Villalobos Carvajal"
+echo "Israel Bonta Astudillo"
