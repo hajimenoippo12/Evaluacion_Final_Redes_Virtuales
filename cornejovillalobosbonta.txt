@@ -1,3 +1,4 @@
 echo "Cristopher Cornejo Valdivia"
 echo "Cristian Villalobos Carvajal"
-echo "Israel Bonta Astudillo"
+echo "Israel Bonta Astudillo" 
+echo "Curso: Redes Virtuales - Evaluacion FInal" 
